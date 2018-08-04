@@ -20,7 +20,7 @@ By Alex Bozarth
 
 # Code
 
-* https://github.com/CODAIT/MAX-Object-Detector-Web-App
+* https://github.com/IBM/MAX-Object-Detector-Web-App
 
 # Video
 
