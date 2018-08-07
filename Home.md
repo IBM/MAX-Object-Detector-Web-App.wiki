@@ -49,7 +49,7 @@ When the reader has completed this Code Pattern, they will understand how to:
 * Recognize objects in an image using the MAX Model's REST API
 * Run a web application that using the model's REST API
 
-![Architecture](doc/source/images/architecture.png)
+![Architecture](https://github.com/IBM/MAX-Object-Detector-Web-App/blob/master/doc/source/images/architecture.png)
 
 ## Flow
 
