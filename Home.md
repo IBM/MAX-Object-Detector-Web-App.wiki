@@ -70,7 +70,7 @@ free and open source deep learning models.
 
 # Blog
 
-* TBA
+* http://developer.ibm.com/code/?p=41030&preview=1&_ppp=c7efc68a2e
 
 # Links
 
