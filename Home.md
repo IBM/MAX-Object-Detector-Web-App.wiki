@@ -24,7 +24,7 @@ By Alex Bozarth
 
 # Video
 
-* TBA
+* https://youtu.be/Hs6sVWmfVFw
 
 # Overview
 
