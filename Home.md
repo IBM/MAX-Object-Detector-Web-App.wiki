@@ -24,7 +24,7 @@ By Alex Bozarth
 
 # Video
 
-* https://youtu.be/Hs6sVWmfVFw
+* https://www.youtube.com/watch?v=Hs6sVWmfVFw
 
 # Overview
 
